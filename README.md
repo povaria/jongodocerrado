@@ -36,7 +36,7 @@ O nome de cada imagem diz onde ela entra no site:
 
 ## Publicação
 
-O site foi feito para o **GitHub Pages**, a partir da branch `main`, pasta raiz. No plano gratuito, o Pages só publica repositório público; com o repositório privado, o endereço `povaria.github.io/jongodocerrado` ainda não existe. Ao tornar o repositório público e ativar o Pages (Settings → Pages → branch `main`, pasta `/`), esse passa a ser o endereço definitivo do site, e cada atualização enviada para a `main` aparece nele em seguida.
+O site está publicado no **GitHub Pages**, a partir da branch `main`, pasta raiz, no endereço definitivo: **https://povaria.github.io/jongodocerrado/**. Cada atualização enviada para a `main` aparece nele em seguida.
 
 ## Como atualizar
 
