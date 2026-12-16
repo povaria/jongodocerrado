@@ -1,35 +1,49 @@
 # Jongo do Cerrado — site
 
-Site-portfólio do **Jongo do Cerrado**, grupo de estudos e prática do jongo criado em Brasília (DF) em 2014 por Apoena Machado.
+Site-portfólio do **Jongo do Cerrado**, grupo de estudos e prática do jongo criado em Brasília (DF) em 2014 por Apoena Machado. Apresenta o grupo, os mestres e grupos que visitaram o Cerrado, os cartazes dos eventos, as galerias de fotos por ano e mês, quem faz a roda girar e os contatos.
 
-Publicado com GitHub Pages a partir deste repositório, sem servidor nem etapa de construção: basta abrir o `index.html` no navegador.
+É um site estático, sem servidor, sem banco de dados e sem etapa de construção: são arquivos comuns, que qualquer navegador abre. Para ver localmente, baixe o repositório e abra o `index.html` no navegador — as imagens carregam da pasta `imagens/`, ao lado dele.
 
-## Estrutura
+## O que é cada arquivo
 
-Site normal, em arquivos separados:
+| Arquivo | O que é |
+| --- | --- |
+| `index.html` | A página inteira do site: textos, estilo visual e comportamento (menu, galerias, ampliação de fotos e cartazes) num arquivo só, leve (cerca de 123 KB). Ele não guarda as imagens dentro dele; aponta para cada uma pelo caminho relativo `imagens/<nome-do-arquivo>`. |
+| `imagens/` | As 221 imagens do site, uma por arquivo, otimizadas para web (cerca de 5,7 MB no total). É a parte pesada do site, separada de propósito para a página abrir rápido e cada foto poder ser trocada sem mexer no resto. |
+| `.nojekyll` | Arquivo vazio que avisa ao GitHub Pages para servir os arquivos exatamente como estão, sem processar nada. Não apague. |
+| `README.md` | Este arquivo: a explicação do repositório para quem chega nele. |
 
-- `index.html` — a página completa (texto, estilo e comportamento), leve, referenciando cada imagem por caminho relativo.
-- `imagens/` — as 221 imagens do site, uma por arquivo, otimizadas para web:
-  - `cabecalho-tambores-roda.jpg` e `logo-jongo-do-cerrado.png` — cabeçalho;
-  - `secao-*.jpg` — fotos das seções (sobre, mestres, integrantes, Apoena Machado);
-  - `flyer-AAAA-MM-*.jpg` — cartazes dos eventos, por ano e mês;
-  - `galeria-AAAA-MM-<evento>-NN.jpg` — fotos das galerias, por evento, ano e mês;
-  - `contato-tambores-parede-pintada.jpg` — fundo da seção de contato.
-- `.nojekyll` — faz o GitHub Pages servir os arquivos como estão.
+## As imagens, pelo nome
 
-## Conteúdo
+O nome de cada imagem diz onde ela entra no site:
 
-- Apresentação do grupo — “Do Sudeste para o Cerrado”
-- Mestres e grupos que visitaram o Cerrado, com minibio
-- Flyers dos eventos, organizados por ano e mês
-- Galerias de fotos por evento, ano e mês
-- Quem faz a roda girar: integrantes e Apoena Machado
-- Contatos no final da página
+- `cabecalho-tambores-roda.jpg` — foto de abertura da página, com a logo sobreposta.
+- `logo-jongo-do-cerrado.png` — logo do grupo, com fundo transparente.
+- `secao-*.jpg` (13) — fotos das seções da página: sobre o grupo, mestres e grupos visitantes, integrantes e Apoena Machado.
+- `flyer-AAAA-MM-*.jpg` (26) — cartazes dos eventos, nomeados por ano e mês do evento, na seção de flyers.
+- `galeria-AAAA-MM-<evento>-NN.jpg` (179) — fotos das galerias, agrupadas por evento, ano e mês; o `NN` é a ordem da foto dentro do evento. Só entram eventos com 6 ou mais fotos.
+- `contato-tambores-parede-pintada.jpg` — foto de fundo da seção de contatos, no final da página.
+
+## Conteúdo da página
+
+- Abertura com foto da roda e logo — “Do Sudeste para o Cerrado”
+- Sobre o grupo e sua trajetória desde 2014
+- Mestres e grupos que visitaram o Cerrado, com foto e minibio
+- Flyers dos eventos, por ano e mês, ampliáveis ao toque
+- Galerias de fotos por evento, ano e mês, ampliáveis com legenda e crédito
+- Quem faz a roda girar: integrantes ao longo da caminhada e Apoena Machado
+- Contatos no final: Instagram [@jongodocerrado](https://www.instagram.com/jongodocerrado), e-mail e WhatsApp
+
+## Publicação
+
+O site foi feito para o **GitHub Pages**, a partir da branch `main`, pasta raiz. No plano gratuito, o Pages só publica repositório público; com o repositório privado, o endereço `povaria.github.io/jongodocerrado` ainda não existe. Ao tornar o repositório público e ativar o Pages (Settings → Pages → branch `main`, pasta `/`), esse passa a ser o endereço definitivo do site, e cada atualização enviada para a `main` aparece nele em seguida.
 
 ## Como atualizar
 
-O site é gerado a partir do espaço **Jongo do Cerrado** no Muse. Para atualizar: edite o espaço, exporte a nova versão, otimize as imagens e salve cada uma como arquivo próprio em `imagens/`, com nome claro e estável no padrão acima, referenciando no `index.html` por `imagens/<nome>`. Fotos novas devem entrar com legenda de evento, mês/ano e crédito do fotógrafo quando houver.
+1. Edite o site na origem (espaço **Jongo do Cerrado** no Muse) ou direto no `index.html`.
+2. Foto ou cartaz novo: otimize para web, salve como arquivo próprio em `imagens/` seguindo o padrão de nome acima e referencie no `index.html` como `imagens/<nome>`, com legenda de evento, mês/ano e crédito do fotógrafo quando houver.
+3. Envie as alterações para a branch `main`. Não coloque imagem embutida em base64 dentro do `index.html`: é o que mantém a página leve e o repositório organizado.
 
 ## Créditos
 
-Fotos e cartazes do acervo do Jongo do Cerrado e de fotógrafos parceiros, creditados nas legendas do site. Instagram: [@jongodocerrado](https://www.instagram.com/jongodocerrado).
+Fotos e cartazes do acervo do Jongo do Cerrado e de fotógrafos parceiros, creditados nas legendas do site. Instagram do grupo: [@jongodocerrado](https://www.instagram.com/jongodocerrado). Instagram de Apoena Machado: [@apoenamachado](https://www.instagram.com/apoenamachado).
