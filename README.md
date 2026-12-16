@@ -2,13 +2,16 @@
 
 Site-portfólio do **Jongo do Cerrado**, grupo de estudos e prática do jongo criado em Brasília (DF) em 2014 por Apoena Machado. Apresenta o grupo, os mestres e grupos que visitaram o Cerrado, os cartazes dos eventos, as galerias de fotos por ano e mês, quem faz a roda girar e os contatos.
 
-É um site estático, sem servidor, sem banco de dados e sem etapa de construção: são arquivos comuns, que qualquer navegador abre. Para ver localmente, baixe o repositório e abra o `index.html` no navegador — as imagens carregam da pasta `imagens/`, ao lado dele.
+É um site estático, sem servidor, sem banco de dados e sem etapa de construção. A estrutura é fixa e **todo o conteúdo é dinâmico**: o `index.html` (React, sem build) lê o arquivo **`conteudo.json`** e monta a página a partir dele. Para alterar textos ou incluir registros novos — flyer, evento, foto, matéria, link — basta editar o `conteudo.json`, sem tocar no código.
+
+Para ver localmente, sirva a pasta com um servidor simples (por exemplo, `python3 -m http.server` dentro dela e abra `http://localhost:8000`): abrindo o `index.html` direto do disco, o navegador bloqueia a leitura do `conteudo.json`.
 
 ## O que é cada arquivo
 
 | Arquivo | O que é |
 | --- | --- |
-| `index.html` | A página inteira do site: textos, estilo visual e comportamento (menu, galerias, ampliação de fotos e cartazes) num arquivo só, leve (cerca de 123 KB). Ele não guarda as imagens dentro dele; aponta para cada uma pelo caminho relativo `imagens/<nome-do-arquivo>`. |
+| `index.html` | A estrutura estática do site: estilo visual e o código React que monta a página (menu, galerias, ampliação de fotos e cartazes, botões de copiar). Não guarda textos nem imagens; lê tudo do `conteudo.json`. |
+| `conteudo.json` | **Todo o conteúdo do site**: capa, navegação e a lista de seções, cada uma com seus textos e listas de registros (itens, fatos, flyers, anos/eventos/fotos das galerias, matérias, textos para imprensa, links de contato). É o arquivo para editar no dia a dia; ele começa com um campo `_como_editar` explicando o formato. |
 | `imagens/` | As 221 imagens do site, uma por arquivo, otimizadas para web (cerca de 5,7 MB no total). É a parte pesada do site, separada de propósito para a página abrir rápido e cada foto poder ser trocada sem mexer no resto. |
 | `.nojekyll` | Arquivo vazio que avisa ao GitHub Pages para servir os arquivos exatamente como estão, sem processar nada. Não apague. |
 | `README.md` | Este arquivo: a explicação do repositório para quem chega nele. |
@@ -40,9 +43,9 @@ O site está publicado no **GitHub Pages**, a partir da branch `main`, pasta rai
 
 ## Como atualizar
 
-1. Edite o site na origem (espaço **Jongo do Cerrado** no Muse) ou direto no `index.html`.
-2. Foto ou cartaz novo: otimize para web, salve como arquivo próprio em `imagens/` seguindo o padrão de nome acima e referencie no `index.html` como `imagens/<nome>`, com legenda de evento, mês/ano e crédito do fotógrafo quando houver.
-3. Envie as alterações para a branch `main`. Não coloque imagem embutida em base64 dentro do `index.html`: é o que mantém a página leve e o repositório organizado.
+1. **Texto ou registro novo**: edite o `conteudo.json`. Listas são os trechos entre `[ ]`; cada registro é um trecho entre `{ }`. Para incluir, copie um item da lista (um flyer, um evento, uma foto, uma matéria), cole no fim dela e troque os valores, mantendo as vírgulas entre os itens. Campos terminados em `_html` aceitam `<strong>` e `<em>`.
+2. **Foto ou cartaz novo**: otimize para web, salve como arquivo próprio em `imagens/` seguindo o padrão de nome acima e aponte o campo `src` do registro para `imagens/<nome>`, com `alt`, legenda de evento, mês/ano e crédito do fotógrafo quando houver.
+3. Envie as alterações para a branch `main`; o Pages republica o mesmo endereço em seguida. Mudança de estrutura ou visual é no `index.html`; mudança de conteúdo é sempre no `conteudo.json`.
 
 ## Créditos
 
