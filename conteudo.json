@@ -113,7 +113,7 @@
       "rotulo": "Oficinas",
       "titulo": "Onde o jongo foi ensinado e aprendido",
       "paragrafos_html": [
-        "Das trocas do grupo surgiu a ideia de fazer oficinas de jongo, apresentando a cultura para a povaria do Centro-Oeste. Foram diversos espaços pelo Distrito Federal."
+        "Desde 2014 o grupo faz oficinas de jongo e rodas, apresentando a cultura para a povaria do Centro-Oeste. Foram diversos espaços pelo Distrito Federal."
       ],
       "itens": [
         {
@@ -171,11 +171,12 @@
         },
         {
           "imagem": {
-            "src": "imagens/secao-roda-de-jongo-formada-no-palco-em-apresentacao.jpg",
-            "alt": "Roda de jongo formada no palco em apresentação"
+            "src": "imagens/secao-festival-matrizes-vovo-maria.jpg",
+            "alt": "Vovó Maria, do Jongo da Serrinha, sorrindo durante o Festival Matrizes"
           },
           "titulo": "Festival Matrizes",
-          "texto_html": "Encontro com Vovó Maria, do Jongo da Serrinha, e seu grupo."
+          "texto_html": "Encontro com Vovó Maria, do Jongo da Serrinha, e seu grupo.",
+          "credito": "Vovó Maria, do Jongo da Serrinha — acervo do grupo."
         },
         {
           "titulo": "Jongo da Independência — São Paulo",
@@ -197,7 +198,7 @@
       "titulo": "Quem faz a roda girar",
       "paragrafos_html": [
         "O Jongo do Cerrado é um grupo aberto: além da base que sustenta as rodas, as oficinas e os encontros, muitos parceiros e amigos seguem junto nessa caminhada. É uma formação coletiva, feita de quem chega para estudar os toques, os pontos, os tambores e a dança — e de quem, com o tempo, passa a ensinar também.",
-        "Como toda roda viva, a formação se renova. No portfólio do grupo, o <em>Portifa</em>, a base da época reunia nomes como Francisco Lopes, Shaira Ribeiro, Vivian Campelo, Tatiana Jubé, Victor Pacheco, Kenya Ricarte e Moisés Cintra, entre outros. Desde então, alguns integrantes seguiram outros caminhos e novos jongueiros e jongueiras chegaram: o registro daquela época fica como memória da caminhada, e a roda segue girando com quem está nela hoje."
+        "Como toda roda viva, a formação se renova. A base da época reunia nomes como Francisco Lopes, Shaira Ribeiro, Vivian Campelo, Tatiana Jubé, Victor Pacheco, Kenya Ricarte, Rayane Mutante, Iaiá Mesquita, Emanoel Lisboa, Regina, Debora, Camila, Isabella de Menezes, Luiz Felipe, Elaine Monteiro e Moisés Cintra, entre outros. Desde então, alguns integrantes seguiram outros caminhos e novos jongueiros e jongueiras chegaram: o registro daquela época fica como memória da caminhada, e a roda segue girando com quem está nela hoje."
       ],
       "foto": {
         "src": "imagens/secao-grupo-do-jongo-do-cerrado-reunido-com-os-tambores.jpg",
@@ -223,8 +224,8 @@
             "src": "imagens/secao-apoena-machado-de-camisa-branca-e-guias-no-pescoco.jpg",
             "alt": "Apoena Machado de camisa branca e guias no pescoço, em roda",
             "posicao": "center 20%",
-            "legenda": "Ensaio fotográfico do grupo, fevereiro de 2020 · Foto: Davi Mello",
-            "legenda_ampliada": "Apoena Machado — ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+            "legenda": "Roda na Casa Luz de Yorimá, fevereiro de 2020 · Foto: Davi Mello",
+            "legenda_ampliada": "Apoena Machado — Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
           },
           {
             "src": "imagens/secao-apoena-machado-cantando-ao-microfone-junto-aos.jpg",
@@ -834,47 +835,47 @@
           "eventos": [
             {
               "quando": "fevereiro de 2020",
-              "titulo": "Ensaio fotográfico do grupo",
+              "titulo": "Roda na Casa Luz de Yorimá",
               "fotos": [
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-01.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-02.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-03.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-04.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-05.jpg",
-                  "alt": "Apoena Machado — ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Apoena Machado — ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Apoena Machado — Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Apoena Machado — Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-06.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-07.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 },
                 {
                   "src": "imagens/galeria-2020-02-ensaio-fotografico-do-grupo-08.jpg",
-                  "alt": "Ensaio fotográfico do grupo — fevereiro de 2020",
-                  "legenda_ampliada": "Ensaio fotográfico do grupo — fevereiro de 2020 · Foto: Davi Mello"
+                  "alt": "Roda na Casa Luz de Yorimá — fevereiro de 2020",
+                  "legenda_ampliada": "Roda na Casa Luz de Yorimá — fevereiro de 2020 · Foto: Davi Mello"
                 }
               ]
             }
@@ -1208,37 +1209,37 @@
             },
             {
               "quando": "outubro de 2023",
-              "titulo": "Encontro de outubro",
+              "titulo": "Vivência de Jongo no espaço Batucagê em Goiânia",
               "fotos": [
                 {
                   "src": "imagens/galeria-2023-10-encontro-de-outubro-01.jpg",
-                  "alt": "Encontro de outubro — outubro de 2023",
-                  "legenda_ampliada": "Encontro de outubro — outubro de 2023 · Foto: acervo do grupo"
+                  "alt": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023",
+                  "legenda_ampliada": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023 · Foto: acervo do grupo"
                 },
                 {
                   "src": "imagens/galeria-2023-10-encontro-de-outubro-02.jpg",
-                  "alt": "Encontro de outubro — outubro de 2023",
-                  "legenda_ampliada": "Encontro de outubro — outubro de 2023 · Foto: acervo do grupo"
+                  "alt": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023",
+                  "legenda_ampliada": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023 · Foto: acervo do grupo"
                 },
                 {
                   "src": "imagens/galeria-2023-10-encontro-de-outubro-03.jpg",
-                  "alt": "Encontro de outubro — outubro de 2023",
-                  "legenda_ampliada": "Encontro de outubro — outubro de 2023 · Foto: acervo do grupo"
+                  "alt": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023",
+                  "legenda_ampliada": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023 · Foto: acervo do grupo"
                 },
                 {
                   "src": "imagens/galeria-2023-10-encontro-de-outubro-04.jpg",
-                  "alt": "Encontro de outubro — outubro de 2023",
-                  "legenda_ampliada": "Encontro de outubro — outubro de 2023 · Foto: acervo do grupo"
+                  "alt": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023",
+                  "legenda_ampliada": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023 · Foto: acervo do grupo"
                 },
                 {
                   "src": "imagens/galeria-2023-10-encontro-de-outubro-05.jpg",
-                  "alt": "Encontro de outubro — outubro de 2023",
-                  "legenda_ampliada": "Encontro de outubro — outubro de 2023 · Foto: acervo do grupo"
+                  "alt": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023",
+                  "legenda_ampliada": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023 · Foto: acervo do grupo"
                 },
                 {
                   "src": "imagens/galeria-2023-10-encontro-de-outubro-06.jpg",
-                  "alt": "Encontro de outubro — outubro de 2023",
-                  "legenda_ampliada": "Encontro de outubro — outubro de 2023 · Foto: acervo do grupo"
+                  "alt": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023",
+                  "legenda_ampliada": "Vivência de Jongo no espaço Batucagê em Goiânia — outubro de 2023 · Foto: acervo do grupo"
                 }
               ]
             },
