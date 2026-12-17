@@ -37,6 +37,10 @@
       "destino": "#integrantes"
     },
     {
+      "rotulo": "Mídia",
+      "destino": "#midia"
+    },
+    {
       "rotulo": "Flyers",
       "destino": "#flyers"
     },
@@ -243,6 +247,181 @@
           }
         ]
       }
+    },
+    {
+      "id": "midia",
+      "rotulo": "Mídia",
+      "titulo": "Ouça, assista, conheça",
+      "introducao_html": "Podcasts, vídeos e músicas do Jongo do Cerrado. Deslize para o lado e toque num cartão para abrir.",
+      "categorias": [
+        {
+          "nome": "Música",
+          "itens": [
+            {
+              "titulo": "Zimininu caminha com vovô (Jongo)",
+              "descricao": "Ponto de jongo na voz de Apoena Machado.",
+              "capa": "imagens/midia-sc-caminha-com-vovo.jpg",
+              "url": "https://soundcloud.com/apoena/caminha-com-vovo",
+              "fonte": "SoundCloud",
+              "embed": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fapoena%2Fcaminha-com-vovo&color=%239c3a10&auto_play=true&hide_related=true&show_comments=false&visual=true"
+            },
+            {
+              "titulo": "Folhas pro meu Congá (Jongo)",
+              "descricao": "Ponto de jongo registrado por Apoena.",
+              "capa": "imagens/midia-sc-folhas-pro-meu-conga.jpg",
+              "url": "https://soundcloud.com/apoena/folhas-pro-meu-conga",
+              "fonte": "SoundCloud",
+              "embed": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fapoena%2Ffolhas-pro-meu-conga&color=%239c3a10&auto_play=true&hide_related=true&show_comments=false&visual=true"
+            },
+            {
+              "titulo": "Misericórdia - Jefinho Tamandaré - Vivência Jongo do Cerrado",
+              "descricao": "Registro da vivência com Mestre Jefinho Tamandaré no Jongo do Cerrado.",
+              "capa": "imagens/midia-sc-10misericordia-jefinho-tamandare-vivencia-jongo-do-cerrado.jpg",
+              "url": "https://soundcloud.com/apoena/10misericordia-jefinho-tamandare-vivencia-jongo-do-cerrado",
+              "fonte": "SoundCloud",
+              "embed": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fapoena%2F10misericordia-jefinho-tamandare-vivencia-jongo-do-cerrado&color=%239c3a10&auto_play=true&hide_related=true&show_comments=false&visual=true"
+            },
+            {
+              "titulo": "Adeus Povo Bom - (Jongo)",
+              "descricao": "Ponto de despedida na voz de Apoena Machado.",
+              "capa": "imagens/midia-sc-adeus-povo-bom-jongo.jpg",
+              "url": "https://soundcloud.com/apoena/adeus-povo-bom-jongo",
+              "fonte": "SoundCloud",
+              "embed": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fapoena%2Fadeus-povo-bom-jongo&color=%239c3a10&auto_play=true&hide_related=true&show_comments=false&visual=true"
+            },
+            {
+              "titulo": "Encantaria e Crianças do Beco - Foi na beira do mar (jongo)",
+              "descricao": "Encantaria e Crianças do Beco cantando jongo.",
+              "capa": "imagens/midia-sc-3-encantaria-e-crian-as-do.jpg",
+              "url": "https://soundcloud.com/apoena/3-encantaria-e-crian-as-do",
+              "fonte": "SoundCloud",
+              "embed": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fapoena%2F3-encantaria-e-crian-as-do&color=%239c3a10&auto_play=true&hide_related=true&show_comments=false&visual=true"
+            },
+            {
+              "titulo": "Encantaria e Crianças do Beco - Minha mãe é uma sereia (jongo)",
+              "descricao": "Encantaria e Crianças do Beco cantando jongo.",
+              "capa": "imagens/midia-sc-2-encantaria-e-crian-as-do.jpg",
+              "url": "https://soundcloud.com/apoena/2-encantaria-e-crian-as-do",
+              "fonte": "SoundCloud",
+              "embed": "https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fapoena%2F2-encantaria-e-crian-as-do&color=%239c3a10&auto_play=true&hide_related=true&show_comments=false&visual=true"
+            }
+          ]
+        },
+        {
+          "nome": "Vídeos",
+          "itens": [
+            {
+              "titulo": "Brasilidade — Jongo (com audiodescrição)",
+              "descricao": "Episódio da TV Câmara dedicado ao jongo, patrimônio cultural do Brasil desde 2005.",
+              "capa": "imagens/midia-_A-5kNkVaUE.jpg",
+              "url": "https://youtu.be/_A-5kNkVaUE",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/_A-5kNkVaUE?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "O Jongo Cura — Shária Ribeiro",
+              "descricao": "Registro de vivência de jongo na Vila Telebrasília, Projeto Waldir Azevedo.",
+              "capa": "imagens/midia-mBHetidfAFo.jpg",
+              "url": "https://youtu.be/mBHetidfAFo",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/mBHetidfAFo?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Oficina de Jongo do Cerrado com Apoena Machado",
+              "descricao": "Oficina na Casa Luz de Yorimá — Terreiro Cabocla Jupiara.",
+              "capa": "imagens/midia-sxpUbHpCSPg.jpg",
+              "url": "https://youtu.be/sxpUbHpCSPg",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/sxpUbHpCSPg?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Vivência na Ocupação da CCN — UnB (2016)",
+              "descricao": "Vivência de jongo na resistência do Centro de Convivência Negra da UnB.",
+              "capa": "imagens/midia-0ShO77r_Fpg.jpg",
+              "url": "https://youtu.be/0ShO77r_Fpg",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/0ShO77r_Fpg?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Vivência de Jongo — Terça",
+              "descricao": "Encontros de estudo e vivência do jongo no espaço Kifanda.",
+              "capa": "imagens/midia-TyM8uAoXo0k.jpg",
+              "url": "https://youtu.be/TyM8uAoXo0k",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/TyM8uAoXo0k?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Oficina de Jongo — Vila Telebrasília",
+              "descricao": "Oficinas regulares para todas as idades, ministradas por Apoena Machado.",
+              "capa": "imagens/midia-_Y0aUjczRhk.jpg",
+              "url": "https://youtu.be/_Y0aUjczRhk",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/_Y0aUjczRhk?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Jongo e Samba de Roda pelo Cerrado!",
+              "descricao": "Jongo do Cerrado e Sambadeiras de Roda em ato pela defesa do Cerrado.",
+              "capa": "imagens/midia-1YS-Q7aCvPY.jpg",
+              "url": "https://youtu.be/1YS-Q7aCvPY",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/1YS-Q7aCvPY?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Roda de Jongo na Casa Luz de Yorimá",
+              "descricao": "Roda realizada em 28/04/2023 no Terreiro da Cabocla Jupiara.",
+              "capa": "imagens/midia-r2AITDl7b2s.jpg",
+              "url": "https://youtu.be/r2AITDl7b2s",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/r2AITDl7b2s?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Roda de Jongo na Esplanada",
+              "descricao": "Ponto “Minha raíz é negra”, do Jongo de Pinheiral/RJ — 31/12/2016.",
+              "capa": "imagens/midia-hNZTPgzOlHI.jpg",
+              "url": "https://youtu.be/hNZTPgzOlHI",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/hNZTPgzOlHI?autoplay=1&rel=0"
+            },
+            {
+              "titulo": "Jociara Souza — Oficina de Jongo",
+              "descricao": "Oficina na Casa de Cultura Luz de Yorimá, em Brasília.",
+              "capa": "imagens/midia-GWLLmR0AXN8.jpg",
+              "url": "https://youtu.be/GWLLmR0AXN8",
+              "fonte": "YouTube",
+              "embed": "https://www.youtube.com/embed/GWLLmR0AXN8?autoplay=1&rel=0"
+            }
+          ]
+        },
+        {
+          "nome": "Podcast",
+          "itens": [
+            {
+              "titulo": "Jongo com Mestre Jefinho Tamandaré",
+              "descricao": "Episódio do podcast Beira Mundo com o mestre do Jongo do Tamandaré.",
+              "capa": "imagens/midia-14u0xSLeKFWERh69OcNqI9.jpg",
+              "url": "https://open.spotify.com/episode/14u0xSLeKFWERh69OcNqI9",
+              "fonte": "Spotify",
+              "embed": "https://open.spotify.com/embed/episode/14u0xSLeKFWERh69OcNqI9?utm_source=generator"
+            },
+            {
+              "titulo": "Vamos Falar de Negritude — Apoena Machado",
+              "descricao": "Conversa com Apoena Machado, outubro de 2022.",
+              "capa": "imagens/midia-6744ezm4zWXjwUUsSualRE.jpg",
+              "url": "https://open.spotify.com/episode/6744ezm4zWXjwUUsSualRE",
+              "fonte": "Spotify",
+              "embed": "https://open.spotify.com/embed/episode/6744ezm4zWXjwUUsSualRE?utm_source=generator"
+            },
+            {
+              "titulo": "“Minha raíz é negra”",
+              "descricao": "Episódio 21 do podcast Pausa de Colcheia.",
+              "capa": "imagens/midia-4YkgyRCvdVhVp1QnPIzOre.jpg",
+              "url": "https://open.spotify.com/episode/4YkgyRCvdVhVp1QnPIzOre",
+              "fonte": "Spotify",
+              "embed": "https://open.spotify.com/embed/episode/4YkgyRCvdVhVp1QnPIzOre?utm_source=generator"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "flyers",
