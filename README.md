@@ -12,7 +12,7 @@ Para ver localmente, sirva a pasta com um servidor simples (por exemplo, `python
 | --- | --- |
 | `index.html` | A estrutura estática do site: estilo visual e o código React que monta a página (menu, galerias, ampliação de fotos e cartazes, botões de copiar). Não guarda textos nem imagens; lê tudo do `conteudo.json`. |
 | `conteudo.json` | **Todo o conteúdo do site**: capa, navegação e a lista de seções, cada uma com seus textos e listas de registros (itens, fatos, flyers, anos/eventos/fotos das galerias, matérias, textos para imprensa, links de contato). É o arquivo para editar no dia a dia; ele começa com um campo `_como_editar` explicando o formato. |
-| `imagens/` | As 221 imagens do site, uma por arquivo, otimizadas para web (cerca de 5,7 MB no total). É a parte pesada do site, separada de propósito para a página abrir rápido e cada foto poder ser trocada sem mexer no resto. |
+| `imagens/` | As 222 imagens do site, uma por arquivo, otimizadas para web (cerca de 6,0 MB no total). É a parte pesada do site, separada de propósito para a página abrir rápido e cada foto poder ser trocada sem mexer no resto. |
 | `.nojekyll` | Arquivo vazio que avisa ao GitHub Pages para servir os arquivos exatamente como estão, sem processar nada. Não apague. |
 | `README.md` | Este arquivo: a explicação do repositório para quem chega nele. |
 
@@ -25,6 +25,7 @@ O nome de cada imagem diz onde ela entra no site:
 - `secao-*.jpg` (13) — fotos das seções da página: sobre o grupo, mestres e grupos visitantes, integrantes e Apoena Machado.
 - `flyer-AAAA-MM-*.jpg` (26) — cartazes dos eventos, nomeados por ano e mês do evento, na seção de flyers.
 - `galeria-AAAA-MM-<evento>-NN.jpg` (179) — fotos das galerias, agrupadas por evento, ano e mês; o `NN` é a ordem da foto dentro do evento. Só entram eventos com 6 ou mais fotos.
+- `compartilhamento.jpg` — cartão 1200×630 da prévia do link, quando o site é compartilhado no WhatsApp e nas redes.
 - `contato-tambores-parede-pintada.jpg` — foto de fundo da seção de contatos, no final da página.
 
 ## Conteúdo da página
